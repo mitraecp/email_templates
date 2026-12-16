@@ -20,8 +20,8 @@ app.post("/send-invite", function (_req, resp) {
       host: "smtp.gmail.com",
       port: 587,
       auth: {
-        user: "mitra.industria.dev@gmail.com",
-        pass: "porqvzmvkqrmkarp",
+        user: process.env.GMAIL_USER,
+        pass: process.env.GMAIL_APP_PASSWORD,
       },
     });
 
@@ -49,8 +49,8 @@ app.post("/send-confirm", function (_req, resp) {
       host: "smtp.gmail.com",
       port: 587,
       auth: {
-        user: "mitra.industria.dev@gmail.com",
-        pass: "porqvzmvkqrmkarp",
+        user: process.env.GMAIL_USER,
+        pass: process.env.GMAIL_APP_PASSWORD,
       },
     });
 
